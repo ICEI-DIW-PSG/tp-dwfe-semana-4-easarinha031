@@ -1,3 +1,136 @@
 body {
-    background-color: aquamarine;
+    background-color: #aa97ff;
+}
+header 
+{ 
+    background-color: hsl(266, 100%, 60%);
+}
+#conteudo
+{
+    background-color: hsl(315, 100%, 88%);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto 0 auto;
+    width: 80%;
+}
+.coluna-esquerda
+{
+    background-color: hsl(202, 100%, 89%);
+    border-radius: 5px;
+    padding: 15px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    width: 70%;
+}
+.coluna-direita
+{
+    background-color: hsl(203, 57%, 62%);
+    order: 2;
+    column-gap: 20px;
+    border-radius: 5px;
+    padding: 15px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    width: 20%;
+}
+footer
+{
+    background-color: hsl(266, 100%, 60%);
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+}
+article
+{
+    background-color: hsl(310, 89%, 76%);
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+    margin-top: 200px;
+    width: 65%;
+    position: relative;
+}
+section
+{
+    background-color: lightpink;
+    margin-bottom: -15px;
+    width: 70%;
+}
+.seu-container-pai
+{
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 20px;
+}
+aside
+{
+    background-color: lch(94.93% 17.92 89.21);
+    order: 2;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 20px;
+    width: 300px;
+    grid-column: 2;
+}
+.conteudo-principal
+{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    width: 90%;
+}
+.container-conteudo
+{
+    background-color: hsl(202, 100%, 89%);
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+}
+.lado-esquerdo
+{
+    background-color: hsl(202, 100%, 89%);
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 20px;
+    width: 80%;
+}
+.lado-direito
+{
+width: 20%;
+}
+.container-topo
+{
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    margin: auto;
+}
+.secao-texto
+{
+    width: 20%;
+    background-color: hsl(202, 100%, 89%);
+    padding: 20px;
+    margin-top: 10px;
+}
+.secao-museus
+{
+    width: 100%;
+    background-color: hsl(203, 57%, 62%);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: -50px;
+}
+img
+{
+    width: 300px;
+}
+menu
+{
+    background-color: #ee4f7e;
 }

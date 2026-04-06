@@ -9,10 +9,10 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Sara Assis Figueiredo Dias
+- Matricula: 
+- Proposta de projeto escolhida: Lugares e experiências
+- Breve descrição sobre seu projeto: no meu projeto, eu quis fazer um guia turistico de Belo Horizonte, colocando eventos e pontos turisticos. Seria voltado mais para turistas do que pessoas que ja moram na região, porem também serve para quem já é de Belo Hrizonte, indicando vários lugares interessantes da cidade e mais famosos também.
 
 
 ## Print do(s) wireframe(s) criado
@@ -20,8 +20,10 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 
 <<  COLOQUE A IMAGEM AQUI >>
+![captura de tela do wireframe que eu criei](image-1.png)
 
 
 ## Print da home-page criada
 
 <<  COLOQUE A IMAGEM AQUI >>
+![captura de tela do home-page](image.png)
